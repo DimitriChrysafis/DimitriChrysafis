@@ -1,6 +1,6 @@
 # Dimitri Chrysafis
 
-CS at UW–Madison · Open source contributor · [Website](https://dimitrichrysafis.github.io/)
+CS at UW–Madison · Open source contributor · [Website](https://dimitrichrysafis.github.io/) · [LinkedIn](https://www.linkedin.com/in/dimitrichrysafis/)
 
 ## Some of my favorite projects
 
