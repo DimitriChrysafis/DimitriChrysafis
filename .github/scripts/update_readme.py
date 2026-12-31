@@ -47,6 +47,13 @@ def main() -> int:
         print(f"Missing {START} ... {END} markers in README.md", file=sys.stderr)
         return 1
 
+    private = int(os.environ["PRIVATE_MERGES"])
+    q = urllib.parse.quote(f"is:public is:pr is:merged author:{AUTHOR}")
+    public = api_get(f"https://api.github.com/search/issues?q={q}&per_page=1", token)
+    if public["incomplete_results"] or private < 0:
+        raise ValueError("Invalid merged PR counts")
+    total = public["total_count"] + private
+    counts = {}
     total_prs = 0
     items = []
     for label, repo, icon in REPOS:
@@ -58,6 +65,7 @@ def main() -> int:
         prs = int(search["total_count"])
         info = api_get(f"https://api.github.com/repos/{repo}", token)
         stars = int(info["stargazers_count"])
+        counts[repo] = prs
         total_prs += prs
         pr_url = f"https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{AUTHOR}"
         items.append(
@@ -71,7 +79,19 @@ def main() -> int:
     row = "&nbsp;&nbsp;&nbsp; ".join(items)
     block = f"{START}\n{total_prs} merged pull {plural} across these four projects.\n\n{row}\n{END}"
 
-    updated = pattern.sub(block, text, count=1)
+    snapshot = Path(".github/contributions.json")
+    if snapshot.exists():
+        old = json.loads(snapshot.read_text())
+        if total < old["total"] or any(n < old["projects"][repo] for repo, n in counts.items()):
+            raise ValueError("Counts decreased, check search results and repository visibility")
+    if total_prs > public["total_count"]:
+        raise ValueError("Inconsistent GitHub search results")
+    updated, matches = re.subn(r"(?m)^\d+ merged pull requests across all repositories\.$",
+                               f"{total} merged pull requests across all repositories.", text)
+    if matches != 1:
+        raise ValueError("Expected one overall total in README.md")
+    updated = pattern.sub(block, updated, count=1)
+    snapshot.write_text(json.dumps({"total": total, "projects": counts}, indent=2) + "\n")
     if updated != text:
         readme_path.write_text(updated, encoding="utf-8")
         print("README.md updated.")
