@@ -69,7 +69,7 @@ def main() -> int:
 
     plural = "request" if total_prs == 1 else "requests"
     row = "&nbsp;&nbsp;&nbsp; ".join(items)
-    block = f"{START}\n{total_prs} merged pull {plural}.\n\n{row}\n{END}"
+    block = f"{START}\n{total_prs} merged pull {plural} across these four projects.\n\n{row}\n{END}"
 
     updated = pattern.sub(block, text, count=1)
     if updated != text:
