@@ -11,6 +11,8 @@ CS at UW–Madison · Open source contributor · [Website](https://dimitrichrysa
 
 ## Top open source contributions
 
+185 merged pull requests across all repositories.
+
 <!-- oss:start -->
 147 merged pull requests across these four projects.
 
