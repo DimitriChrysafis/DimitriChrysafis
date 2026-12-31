@@ -11,10 +11,10 @@ CS at UW–Madison · Open source contributor · [Website](https://dimitrichrysa
 
 ## Top open source contributions
 
-185 merged pull requests across all repositories.
+192 merged pull requests across all repositories.
 
 <!-- oss:start -->
-147 merged pull requests across these four projects.
+154 merged pull requests across these four projects.
 
-<a href="https://github.com/unslothai/unsloth/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/unsloth.png" width="16" height="16" align="absmiddle" alt="">&nbsp;Unsloth</a>&nbsp;<sub>80&nbsp;&#9733;&nbsp;86.2k</sub>&nbsp;&nbsp;&nbsp; <a href="https://github.com/Neywa-Labs/mlx-audio/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/mlx-audio.png" width="16" height="16" align="absmiddle" alt="">&nbsp;MLX&nbsp;Audio</a>&nbsp;<sub>38&nbsp;&#9733;&nbsp;8.6k</sub>&nbsp;&nbsp;&nbsp; <a href="https://github.com/0xShug0/audio.cpp/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/audio-cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;audio.cpp</a>&nbsp;<sub>20&nbsp;&#9733;&nbsp;5.2k</sub>&nbsp;&nbsp;&nbsp; <a href="https://github.com/rohitg00/agentmemory/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/agentmemory.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;agentmemory</a>&nbsp;<sub>9&nbsp;&#9733;&nbsp;31.2k</sub>
+<a href="https://github.com/unslothai/unsloth/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/unsloth.png" width="16" height="16" align="absmiddle" alt="">&nbsp;Unsloth</a>&nbsp;<sub>80&nbsp;&#9733;&nbsp;86.2k</sub>&nbsp;&nbsp;&nbsp; <a href="https://github.com/Neywa-Labs/mlx-audio/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/mlx-audio.png" width="16" height="16" align="absmiddle" alt="">&nbsp;MLX&nbsp;Audio</a>&nbsp;<sub>42&nbsp;&#9733;&nbsp;8.6k</sub>&nbsp;&nbsp;&nbsp; <a href="https://github.com/0xShug0/audio.cpp/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/audio-cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;audio.cpp</a>&nbsp;<sub>23&nbsp;&#9733;&nbsp;5.3k</sub>&nbsp;&nbsp;&nbsp; <a href="https://github.com/rohitg00/agentmemory/pulls?q=is%3Apr+is%3Amerged+author%3ADimitriChrysafis"><img src="assets/agentmemory.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;agentmemory</a>&nbsp;<sub>9&nbsp;&#9733;&nbsp;31.2k</sub>
 <!-- oss:end -->
